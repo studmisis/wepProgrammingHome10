@@ -1,0 +1,40 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Ali",
+      "grade": 95,
+      "group": "ИВТ-101",
+      "enrollmentDate": "2024-09-01",
+      "status": "expelled",
+      "expelledReason": "просто так",
+      "leaveEndDate": ""
+    },
+    {
+      "id": 2,
+      "name": "Sara",
+      "grade": 90,
+      "group": "ИВТ-102",
+      "enrollmentDate": "2024-09-01",
+      "status": "active",
+      "expelledReason": ""
+    },
+    {
+      "id": 3,
+      "name": "Omar",
+      "grade": 55,
+      "group": "ПИ-201",
+      "enrollmentDate": "2024-09-01",
+      "status": "active",
+      "expelledReason": ""
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "teacher",
+      "password": "12345",
+      "name": "Преподаватель"
+    }
+  ]
+}
